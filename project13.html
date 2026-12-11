@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="The Museum Serum is a custom Dying Light level by Xuehan Li that uses enemy encounters and changing UV safe zones to guide players through a museum.">
+	<title>The Museum Serum | Xuehan Li</title>
+	<link href="css/bootstrap.css" rel="stylesheet">
+	<link href="css/font-awesome.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700,800" rel="stylesheet">
+	<link href="css/project-detail.css" rel="stylesheet">
+	<link href="css/portfolio-improvements.css" rel="stylesheet">
+	<style>
+		.gameplay-video {
+			display: block;
+			width: 100%;
+			height: auto;
+			aspect-ratio: 16 / 9;
+			object-fit: contain;
+			background: #0f0f1b;
+			border-radius: 8px;
+			box-shadow: 0 8px 25px rgba(0, 0, 0, .15);
+		}
+
+		.media-card img {
+			height: auto;
+		}
+	</style>
+</head>
+<body>
+	<header class="my-clean-header">
+		<div class="my-clean-logo">
+			<a href="index.html" title="Xuehan Li - Portfolio">XUEHAN LI</a>
+			<span class="job-title">Level Designer</span>
+		</div>
+		<ul class="my-clean-nav">
+			<li><a href="index.html">HOME</a></li>
+			<li class="dropdown">
+				<a href="index.html#work" class="dropbtn">PROJECTS <i class="fa fa-angle-down"></i></a>
+				<div class="dropdown-content">
+					<div class="dropdown-category-title">Personal Projects</div>
+					<a href="project13.html" aria-current="page">The Museum Serum (Dying Light)</a>
+					<a href="project1.html">Containment Breach (Starfield)</a>
+					<a href="project3.html">Invalid Prescription (Starfield)</a>
+					<a href="project4.html">Escape from the Power Plant (Half-Life 2)</a>
+					<a href="project2.html">Cold Front (Multiplayer CTF Map)</a>
+					<div class="dropdown-category-title">Team Projects</div>
+					<a href="project7.html">Petalnaut</a>
+					<a href="project8.html">Hamsterballin'</a>
+					<a href="project9.html">Unannounced Project</a>
+					<div class="dropdown-category-title">Game Jams</div>
+					<a href="project10.html">GGJ 2024: Health Not High</a>
+					<a href="project11.html">LD 55: Summon</a>
+					<a href="project12.html">GMTK 2024: Terrarium</a>
+				</div>
+			</li>
+			<li><a href="index.html#about">ABOUT</a></li>
+			<li><a class="resume-nav-link" href="resume.html">RESUME</a></li>
+			<li><a href="index.html#contact">CONTACT</a></li>
+		</ul>
+	</header>
+
+	<main class="project-detail-container">
+		<div class="project-header">
+			<h1>The Museum Serum</h1>
+			<p class="subtitle">Dying Light · Level Design &amp; Player Guidance</p>
+		</div>
+
+		<section class="content-section" aria-labelledby="gameplay-demo">
+			<h2 id="gameplay-demo">Gameplay Demo</h2>
+			<video class="gameplay-video" controls playsinline preload="metadata" width="854" height="480"
+				poster="images/project13/uv-balcony.jpg" aria-label="The Museum Serum gameplay demo">
+				<source src="images/project13/lix.mp4" type="video/mp4">
+				<a href="images/project13/lix.mp4">Open the gameplay video</a>
+			</video>
+		</section>
+
+		<div class="fact-grid">
+			<div class="fact-card"><strong>Game</strong><span>Dying Light</span></div>
+			<div class="fact-card"><strong>Project Type</strong><span>Custom Level</span></div>
+			<div class="fact-card"><strong>My Role</strong><span>Level Designer</span></div>
+			<div class="fact-card"><strong>Design Focus</strong><span>Encounters &amp; Player Guidance</span></div>
+		</div>
+
+		<section class="content-section">
+			<h2>Project Overview</h2>
+			<p><em>The Museum Serum</em> takes the player through a museum overrun by infected. The route leads from an elevated path above the exhibition floor to a search for generator fuel and a return to the atrium to restore power.</p>
+			<p>I designed the encounters to help players decide when to move, which route to take, and where they could pause. The approach changes as enemies close distance, reach elevated routes, or enter rooms the player previously used as shelter.</p>
+		</section>
+
+		<section class="content-section">
+			<h2>How the Encounters Guide the Player</h2>
+			<div class="analysis-grid">
+				<div class="analysis-card">
+					<h3>Patrols Create Windows to Move</h3>
+					<p>From the upper ledges, players can see where the infected gather on the exhibition floor. In the crate-lined hall, broken sightlines give them a place to wait and cross as a patrol moves past.</p>
+				</div>
+				<div class="analysis-card">
+					<h3>Enemy Arrivals Change Familiar Rooms</h3>
+					<p>The breach beside the generator puts the next threat in view. The infected gather beyond the barricades before one leaps through the opening and forces the player to respond inside the room.</p>
+				</div>
+				<div class="analysis-card">
+					<h3>Attack Patterns Change the Value of Height</h3>
+					<p>Height gives the player room to observe enemies on the ground. Fast infected can close the gap at a doorway, and debris thrown by the Demolisher can reach the atrium balcony. Each threat changes how long the player can stay in place.</p>
+				</div>
+				<div class="analysis-card">
+					<h3>UV Light Marks Temporary Safety</h3>
+					<p>Purple UV light marks places to pause. When the generator room loses its UV lighting, the player has to deal with incoming enemies and leave to find fuel. Later UV-lit spots in the atrium help the player plan the next crossing to the power box.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="content-section">
+			<h2>Level Gallery</h2>
+			<div class="media-grid">
+				<figure class="media-card">
+					<a href="images/project13/infected-below.jpg" target="_blank" rel="noopener"><img src="images/project13/infected-below.jpg" alt="Infected spread out across the floor beneath the upper ledge" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The upper ledge lets the player see where the infected are gathering before choosing where to descend.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/patrol-cover.jpg" target="_blank" rel="noopener"><img src="images/project13/patrol-cover.jpg" alt="An infected enemy coming into view between crates in the west exhibition hall" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>Crates break the patrolling enemy's line of sight and give the player a place to wait for an opening.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/uv-room-lit.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-lit.jpg" alt="Purple UV light over the generator and a barricaded opening" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>With UV lighting active, the generator room reads as a place to pause.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/uv-room-dark.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-dark.jpg" alt="The same generator room with its purple lighting gone" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>After the UV light goes out, the breach and the nearby infected turn the room into an exposed encounter.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/close-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/close-encounter.jpg" alt="An infected enemy closing in through a gap between barricades" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The narrow breach brings the infected into view just before they close the distance.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/uv-balcony.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-balcony.jpg" alt="UV-lit platforms, stairs, and flying debris in the museum atrium" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The UV-lit balcony gives a clear view of the atrium, while the Demolisher can still threaten it with thrown debris.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/power-panel.jpg" target="_blank" rel="noopener"><img src="images/project13/power-panel.jpg" alt="An open electrical panel next to a purple-lit door" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The power box gives the player a goal to reach across the atrium and a reason to move between lit areas.</figcaption>
+				</figure>
+				<figure class="media-card">
+					<a href="images/project13/scaffolding-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/scaffolding-encounter.jpg" alt="Infected grouped under a raised scaffolding platform" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The final room gives the player another elevated route while enemies gather on the floor below.</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<div class="back-btn-container">
+			<a href="index.html#work" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i> Back to Portfolio</a>
+		</div>
+	</main>
+</body>
+</html>
