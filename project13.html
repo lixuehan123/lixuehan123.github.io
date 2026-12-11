@@ -25,6 +25,89 @@
 		.media-card img {
 			height: auto;
 		}
+		.plan-overview {
+			max-width: 760px;
+			margin: 0 auto 16px;
+		}
+
+		.floor-plans, .encounter-comparison {
+			display: grid;
+			gap: 14px;
+		}
+
+		.floor-plans {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+
+		.floor-plans figure, .encounter-image {
+			margin: 0;
+		}
+
+		.plan-card .plan-link {
+			display: block;
+			background: #fff;
+		}
+
+		.floor-plans .plan-link {
+			display: grid;
+			aspect-ratio: 4 / 3;
+			place-items: center;
+		}
+
+		.plan-crop {
+			display: block;
+			width: var(--preview-width, 100%);
+			aspect-ratio: var(--crop-ratio);
+			overflow: hidden;
+		}
+
+		.plan-card .plan-crop img {
+			width: var(--source-width);
+			max-width: none;
+			aspect-ratio: auto;
+		}
+
+		.plan-card figcaption, .encounter-comparison figcaption {
+			font-weight: 600;
+		}
+
+		.encounter-study + .encounter-study {
+			margin-top: 34px;
+		}
+
+		.encounter-study h3 {
+			margin: 0 0 9px;
+			font-weight: 700;
+		}
+
+		.encounter-study p {
+			text-align: left;
+		}
+
+		.encounter-comparison {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		.level-gallery {
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+			gap: 12px;
+			align-items: start;
+		}
+
+		.level-gallery figcaption {
+			padding: 8px 10px;
+			font-size: 12px;
+		}
+
+		@media (max-width: 768px) {
+			.floor-plans, .encounter-comparison {
+				grid-template-columns: 1fr;
+			}
+
+			.level-gallery {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+		}
 	</style>
 </head>
 <body>
@@ -82,37 +165,85 @@
 			<div class="fact-card"><strong>Design Focus</strong><span>Encounters &amp; Player Guidance</span></div>
 		</div>
 
-		<section class="content-section">
-			<h2>Project Overview</h2>
+		<section class="content-section" aria-labelledby="project-overview">
+			<h2 id="project-overview">Project Overview</h2>
 			<p><em>Afterclose</em> takes the player through a museum overrun by infected. The route leads from an elevated path above the exhibition floor to a search for generator fuel and a return to the atrium to restore power.</p>
 			<p>I designed the encounters to help players decide when to move, which route to take, and where they could pause. The approach changes as enemies close distance, reach elevated routes, or enter rooms the player previously used as shelter.</p>
 		</section>
 
-		<section class="content-section">
-			<h2>How the Encounters Guide the Player</h2>
-			<div class="analysis-grid">
-				<div class="analysis-card">
-					<h3>Patrols Create Windows to Move</h3>
-					<p>From the upper ledges, players can see where the infected gather on the exhibition floor. In the crate-lined hall, broken sightlines give them a place to wait and cross as a patrol moves past.</p>
-				</div>
-				<div class="analysis-card">
-					<h3>Enemy Arrivals Change Familiar Rooms</h3>
-					<p>The breach beside the generator puts the next threat in view. The infected gather beyond the barricades before one leaps through the opening and forces the player to respond inside the room.</p>
-				</div>
-				<div class="analysis-card">
-					<h3>Attack Patterns Change the Value of Height</h3>
-					<p>Height gives the player room to observe enemies on the ground. Fast infected can close the gap at a doorway, and debris thrown by the Demolisher can reach the atrium balcony. Each threat changes how long the player can stay in place.</p>
-				</div>
-				<div class="analysis-card">
-					<h3>UV Light Marks Temporary Safety</h3>
-					<p>Purple UV light marks places to pause. When the generator room loses its UV lighting, the player has to deal with incoming enemies and leave to find fuel. Later UV-lit spots in the atrium help the player plan the next crossing to the power box.</p>
-				</div>
+		<section class="content-section" aria-labelledby="level-layout">
+			<h2 id="level-layout">Level Layout</h2>
+			<p>The design maps trace player routes, enemy patrols, and UV lighting across the museum. Select any map to open it at full size.</p>
+			<figure class="media-card plan-card plan-overview" style="--crop-ratio: 1515 / 1541; --source-width: 132.805%">
+				<a class="plan-link" href="images/project13/level-overview.png" target="_blank" rel="noopener">
+					<span class="plan-crop"><img src="images/project13/level-overview.png" alt="Isometric overview of the museum and laboratory showing player routes, patrols, traversal connections, and UV lights" width="2012" height="1541" loading="lazy"></span>
+				</a>
+				<figcaption>Overview Map</figcaption>
+			</figure>
+			<div class="floor-plans">
+				<figure class="media-card plan-card" style="--crop-ratio: 1345 / 997; --source-width: 184.461%">
+					<a class="plan-link" href="images/project13/museum-second-floor.png" target="_blank" rel="noopener">
+						<span class="plan-crop"><img src="images/project13/museum-second-floor.png" alt="Second-floor museum plan showing the entry route, Volatile patrols, keycard doors, and UV lights" width="2481" height="1754" loading="lazy"></span>
+					</a>
+					<figcaption>Museum · 2nd Floor</figcaption>
+				</figure>
+				<figure class="media-card plan-card" style="--crop-ratio: 1030 / 997; --source-width: 240.874%; --preview-width: 77%">
+					<a class="plan-link" href="images/project13/museum-first-floor.png" target="_blank" rel="noopener">
+						<span class="plan-crop"><img src="images/project13/museum-first-floor.png" alt="First-floor museum plan tracing the fuel objective, the Demolisher encounter, and the return route" width="2481" height="1754" loading="lazy"></span>
+					</a>
+					<figcaption>Museum · 1st Floor</figcaption>
+				</figure>
+				<figure class="media-card plan-card" style="--crop-ratio: 800 / 574; --source-width: 181.500%">
+					<a class="plan-link" href="images/project13/laboratory-third-floor.png" target="_blank" rel="noopener">
+						<span class="plan-crop"><img src="images/project13/laboratory-third-floor.png" alt="Third-floor laboratory plan showing the elevated route to the electrical component and the zipline" width="1452" height="1026" loading="lazy"></span>
+					</a>
+					<figcaption>Laboratory · 3rd Floor</figcaption>
+				</figure>
 			</div>
 		</section>
 
-		<section class="content-section">
-			<h2>Level Gallery</h2>
-			<div class="media-grid">
+		<section class="content-section" aria-labelledby="encounter-design">
+			<h2 id="encounter-design">How the Encounters Guide the Player</h2>
+			<article class="encounter-study">
+				<h3>Patrols Create Windows to Move</h3>
+				<p>From the upper ledges, players can see where the infected gather on the exhibition floor. In the crate-lined hall, broken sightlines give them a place to wait and cross as a patrol moves past.</p>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/patrol-cover.jpg" target="_blank" rel="noopener"><img src="images/project13/patrol-cover.jpg" alt="An infected enemy in a passage between crates in the exhibition hall" width="1920" height="1080" loading="lazy"></a>
+				</figure>
+			</article>
+			<article class="encounter-study">
+				<h3>Enemy Arrivals Change Familiar Rooms</h3>
+				<p>The breach beside the generator puts the next threat in view. The infected gather beyond the barricades before one leaps through the opening and forces the player to respond inside the room.</p>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/uv-room-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-encounter.jpg" alt="An infected enemy leaps into the generator room near the barricaded opening" width="1920" height="1080" loading="lazy"></a>
+				</figure>
+			</article>
+			<article class="encounter-study">
+				<h3>Attack Patterns Change the Value of Height</h3>
+				<p>Height gives the player room to observe enemies on the ground. Fast infected can close the gap at a doorway, and debris thrown by the Demolisher can reach the atrium balcony. Each threat changes how long the player can stay in place.</p>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/uv-balcony.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-balcony.jpg" alt="Debris in flight near the upper balcony overlooking the museum atrium" width="1920" height="1080" loading="lazy"></a>
+				</figure>
+			</article>
+			<article class="encounter-study">
+				<h3>UV Light Marks Temporary Safety</h3>
+				<p>Purple UV light marks places to pause. When the generator room loses its UV lighting, the player has to deal with incoming enemies and leave to find fuel. Later UV-lit spots in the atrium help the player plan the next crossing to the power box.</p>
+				<div class="encounter-comparison">
+					<figure class="media-card encounter-image">
+						<a href="images/project13/uv-room-lit.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-lit.jpg" alt="UV light illuminates the generator room and barricaded opening" width="1920" height="1080" loading="lazy"></a>
+						<figcaption>UV Lighting Active</figcaption>
+					</figure>
+					<figure class="media-card encounter-image">
+						<a href="images/project13/uv-room-dark.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-dark.jpg" alt="The generator room after the purple UV light has gone out" width="1920" height="1080" loading="lazy"></a>
+						<figcaption>After the UV Light Goes Out</figcaption>
+					</figure>
+				</div>
+			</article>
+		</section>
+
+		<section class="content-section" aria-labelledby="level-gallery">
+			<h2 id="level-gallery">Level Gallery</h2>
+			<div class="media-grid level-gallery">
 				<figure class="media-card">
 					<a href="images/project13/infected-below.jpg" target="_blank" rel="noopener"><img src="images/project13/infected-below.jpg" alt="Infected spread out across the floor beneath the upper ledge" width="1920" height="1080" loading="lazy"></a>
 					<figcaption>The upper ledge lets the player see where the infected are gathering before choosing where to descend.</figcaption>
