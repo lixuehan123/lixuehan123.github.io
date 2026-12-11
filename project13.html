@@ -108,6 +108,16 @@
 				grid-template-columns: repeat(2, minmax(0, 1fr));
 			}
 		}
+		.playthrough-link {
+			display: inline-block;
+			margin-top: 12px;
+			font-weight: 600;
+		}
+
+		.video-poster:focus-visible {
+			outline: 3px solid #ff9800;
+			outline-offset: -4px;
+		}
 	</style>
 </head>
 <body>
@@ -156,6 +166,21 @@
 				<source src="images/project13/lix.mp4" type="video/mp4">
 				<a href="images/project13/lix.mp4">Open the gameplay video</a>
 			</video>
+		</section>
+
+
+		<section class="content-section" aria-labelledby="full-playthrough">
+			<h2 id="full-playthrough">Full Playthrough</h2>
+			<div class="video-wrapper click-video"
+				data-video-src="https://player.bilibili.com/player.html?isOutside=true&amp;aid=117768557042202&amp;bvid=BV1QzCdzKENT&amp;cid=44373049688&amp;p=1"
+				data-video-title="Afterclose full playthrough">
+				<button class="video-poster" type="button" aria-label="Play the Afterclose full playthrough">
+					<img src="images/project13/uv-crossing.jpg" alt="" width="1920" height="1080" loading="lazy">
+					<span class="video-play-button"><i class="fa fa-play" aria-hidden="true"></i></span>
+					<span class="video-poster-label">Play full video</span>
+				</button>
+			</div>
+			<a class="playthrough-link" href="https://www.bilibili.com/video/BV1QzCdzKENT/" target="_blank" rel="noopener">Watch on Bilibili</a>
 		</section>
 
 		<div class="fact-grid">
@@ -319,5 +344,6 @@
 			<a href="index.html#work" class="back-btn"><i class="fa fa-arrow-left" aria-hidden="true"></i> Back to Portfolio</a>
 		</div>
 	</main>
+	<script src="js/click-to-play.js" defer></script>
 </body>
 </html>
