@@ -30,12 +30,9 @@
 			margin: 0 auto 16px;
 		}
 
-		.floor-plans, .encounter-comparison {
+		.floor-plans {
 			display: grid;
 			gap: 14px;
-		}
-
-		.floor-plans {
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 		}
 
@@ -67,7 +64,7 @@
 			aspect-ratio: auto;
 		}
 
-		.plan-card figcaption, .encounter-comparison figcaption {
+		.plan-card figcaption {
 			font-weight: 600;
 		}
 
@@ -84,8 +81,8 @@
 			text-align: left;
 		}
 
-		.encounter-comparison {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
+		.encounter-image + .encounter-image {
+			margin-top: 16px;
 		}
 
 		.level-gallery {
@@ -94,13 +91,13 @@
 			align-items: start;
 		}
 
-		.level-gallery figcaption {
-			padding: 8px 10px;
-			font-size: 12px;
+		.encounter-image figcaption {
+			padding: 12px 14px;
+			font-size: 14px;
 		}
 
 		@media (max-width: 768px) {
-			.floor-plans, .encounter-comparison {
+			.floor-plans {
 				grid-template-columns: 1fr;
 			}
 
@@ -233,74 +230,55 @@
 				<h3>Patrols Create Windows to Move</h3>
 				<p>From the upper ledges, players can see where the infected gather on the exhibition floor. In the crate-lined hall, broken sightlines give them a place to wait and cross as a patrol moves past.</p>
 				<figure class="media-card encounter-image">
-					<a href="images/project13/patrol-cover.jpg" target="_blank" rel="noopener"><img src="images/project13/patrol-cover.jpg" alt="An infected enemy in a passage between crates in the exhibition hall" width="1920" height="1080" loading="lazy"></a>
+					<a href="images/project13/infected-below.jpg" target="_blank" rel="noopener"><img src="images/project13/infected-below.jpg" alt="Infected spread out across the floor beneath the upper ledge" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The upper ledge lets the player see where the infected are gathering before choosing where to descend.</figcaption>
+				</figure>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/patrol-cover.jpg" target="_blank" rel="noopener"><img src="images/project13/patrol-cover.jpg" alt="An infected enemy coming into view between crates in the west exhibition hall" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>Crates break the patrolling enemy's line of sight and give the player a place to wait for an opening.</figcaption>
 				</figure>
 			</article>
 			<article class="encounter-study">
 				<h3>Enemy Arrivals Change Familiar Rooms</h3>
 				<p>The breach beside the generator puts the next threat in view. The infected gather beyond the barricades before one leaps through the opening and forces the player to respond inside the room.</p>
 				<figure class="media-card encounter-image">
-					<a href="images/project13/uv-room-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-encounter.jpg" alt="An infected enemy leaps into the generator room near the barricaded opening" width="1920" height="1080" loading="lazy"></a>
+					<a href="images/project13/close-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/close-encounter.jpg" alt="An infected enemy closing in through a gap between barricades" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The narrow breach brings the infected into view just before they close the distance.</figcaption>
 				</figure>
 			</article>
 			<article class="encounter-study">
 				<h3>Attack Patterns Change the Value of Height</h3>
 				<p>Height gives the player room to observe enemies on the ground. Fast infected can close the gap at a doorway, and debris thrown by the Demolisher can reach the atrium balcony. Each threat changes how long the player can stay in place.</p>
 				<figure class="media-card encounter-image">
-					<a href="images/project13/uv-balcony.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-balcony.jpg" alt="Debris in flight near the upper balcony overlooking the museum atrium" width="1920" height="1080" loading="lazy"></a>
+					<a href="images/project13/uv-balcony.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-balcony.jpg" alt="UV-lit platforms, stairs, and flying debris in the museum atrium" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The UV-lit balcony gives a clear view of the atrium, while the Demolisher can still threaten it with thrown debris.</figcaption>
+				</figure>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/scaffolding-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/scaffolding-encounter.jpg" alt="Infected grouped under a raised scaffolding platform" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The final room gives the player another elevated route while enemies gather on the floor below.</figcaption>
 				</figure>
 			</article>
 			<article class="encounter-study">
 				<h3>UV Light Marks Temporary Safety</h3>
 				<p>Purple UV light marks places to pause. When the generator room loses its UV lighting, the player has to deal with incoming enemies and leave to find fuel. Later UV-lit spots in the atrium help the player plan the next crossing to the power box.</p>
-				<div class="encounter-comparison">
-					<figure class="media-card encounter-image">
-						<a href="images/project13/uv-room-lit.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-lit.jpg" alt="UV light illuminates the generator room and barricaded opening" width="1920" height="1080" loading="lazy"></a>
-						<figcaption>UV Lighting Active</figcaption>
-					</figure>
-					<figure class="media-card encounter-image">
-						<a href="images/project13/uv-room-dark.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-dark.jpg" alt="The generator room after the purple UV light has gone out" width="1920" height="1080" loading="lazy"></a>
-						<figcaption>After the UV Light Goes Out</figcaption>
-					</figure>
-				</div>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/uv-room-lit.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-lit.jpg" alt="Purple UV light over the generator and a barricaded opening" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>With UV lighting active, the generator room reads as a place to pause.</figcaption>
+				</figure>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/uv-room-dark.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-dark.jpg" alt="The same generator room with its purple lighting gone" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>After the UV light goes out, the breach and the nearby infected turn the room into an exposed encounter.</figcaption>
+				</figure>
+				<figure class="media-card encounter-image">
+					<a href="images/project13/power-panel.jpg" target="_blank" rel="noopener"><img src="images/project13/power-panel.jpg" alt="An open electrical panel next to a purple-lit door" width="1920" height="1080" loading="lazy"></a>
+					<figcaption>The power box gives the player a goal to reach across the atrium and a reason to move between lit areas.</figcaption>
+				</figure>
 			</article>
 		</section>
 
 		<section class="content-section" aria-labelledby="level-gallery">
 			<h2 id="level-gallery">Level Gallery</h2>
 			<div class="media-grid level-gallery">
-				<figure class="media-card">
-					<a href="images/project13/infected-below.jpg" target="_blank" rel="noopener"><img src="images/project13/infected-below.jpg" alt="Infected spread out across the floor beneath the upper ledge" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>The upper ledge lets the player see where the infected are gathering before choosing where to descend.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/patrol-cover.jpg" target="_blank" rel="noopener"><img src="images/project13/patrol-cover.jpg" alt="An infected enemy coming into view between crates in the west exhibition hall" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>Crates break the patrolling enemy's line of sight and give the player a place to wait for an opening.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/uv-room-lit.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-lit.jpg" alt="Purple UV light over the generator and a barricaded opening" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>With UV lighting active, the generator room reads as a place to pause.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/uv-room-dark.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-room-dark.jpg" alt="The same generator room with its purple lighting gone" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>After the UV light goes out, the breach and the nearby infected turn the room into an exposed encounter.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/close-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/close-encounter.jpg" alt="An infected enemy closing in through a gap between barricades" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>The narrow breach brings the infected into view just before they close the distance.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/uv-balcony.jpg" target="_blank" rel="noopener"><img src="images/project13/uv-balcony.jpg" alt="UV-lit platforms, stairs, and flying debris in the museum atrium" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>The UV-lit balcony gives a clear view of the atrium, while the Demolisher can still threaten it with thrown debris.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/power-panel.jpg" target="_blank" rel="noopener"><img src="images/project13/power-panel.jpg" alt="An open electrical panel next to a purple-lit door" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>The power box gives the player a goal to reach across the atrium and a reason to move between lit areas.</figcaption>
-				</figure>
-				<figure class="media-card">
-					<a href="images/project13/scaffolding-encounter.jpg" target="_blank" rel="noopener"><img src="images/project13/scaffolding-encounter.jpg" alt="Infected grouped under a raised scaffolding platform" width="1920" height="1080" loading="lazy"></a>
-					<figcaption>The final room gives the player another elevated route while enemies gather on the floor below.</figcaption>
-				</figure>
 				<figure class="media-card">
 					<a href="images/project13/entry-threshold.jpg" target="_blank" rel="noopener"><img src="images/project13/entry-threshold.jpg" alt="Fire and violet light visible through the arched entrance" width="1920" height="1080" loading="lazy"></a>
 				</figure>
